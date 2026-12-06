@@ -1,0 +1,40 @@
+{
+  "name": "kayan-web-uiux",
+  "version": "0.1.0",
+  "private": false,
+  "description": "A curated, license-aware web UI/UX reference for Kayan and AI agents.",
+  "type": "module",
+  "scripts": {
+    "dev": "npx serve .",
+    "test": "node --test",
+    "check:licenses": "node scripts/check-licenses.mjs"
+  },
+  "devDependencies": {
+    "@testing-library/react": "latest",
+    "@playwright/test": "latest",
+    "stylelint": "latest",
+    "vitest": "latest",
+    "vite": "latest"
+  },
+  "dependencies": {
+    "@formkit/auto-animate": "latest",
+    "@heroicons/react": "latest",
+    "@phosphor-icons/react": "latest",
+    "@radix-ui/react-dialog": "latest",
+    "@react-spring/web": "latest",
+    "animejs": "latest",
+    "chart.js": "latest",
+    "d3": "latest",
+    "echarts": "latest",
+    "lenis": "latest",
+    "lucide-react": "latest",
+    "lottie-web": "latest",
+    "motion": "latest",
+    "react-hook-form": "latest",
+    "react-aria-components": "latest",
+    "recharts": "latest",
+    "sharp": "latest",
+    "three": "latest",
+    "tailwindcss": "latest"
+  }
+}

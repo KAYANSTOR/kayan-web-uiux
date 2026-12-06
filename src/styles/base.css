@@ -1,0 +1,12 @@
+@import url('../tokens/theme.css');
+
+*, *::before, *::after { box-sizing: border-box; }
+html { color-scheme: dark; font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
+body { margin: 0; background: var(--k-color-bg); color: var(--k-color-text); line-height: 1.6; }
+button, input, select, textarea { font: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--k-color-primary-strong); outline-offset: 3px; }
+.k-surface { background: var(--k-color-surface); border: 1px solid rgb(255 255 255 / .1); border-radius: var(--k-radius-lg); box-shadow: var(--k-shadow-card); }
+.k-button { border: 0; border-radius: var(--k-radius-md); padding: .7rem 1rem; color: white; background: var(--k-color-primary); transition: transform var(--k-duration-fast) var(--k-ease-standard), filter var(--k-duration-fast) var(--k-ease-standard); }
+.k-button:hover { filter: brightness(1.12); transform: translateY(-2px); }
+.k-button:active { transform: translateY(0); }

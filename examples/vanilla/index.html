@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kayan UI Patterns</title><link rel="stylesheet" href="../../src/styles/base.css"></head>
+<body>
+<main style="max-width:960px;margin:auto;padding:3rem 1rem">
+  <p style="color:var(--k-color-primary-strong)">KAYAN / UI-UX REFERENCE</p>
+  <h1>أنماط واجهة عملية قابلة لإعادة الاستخدام</h1>
+  <p style="color:var(--k-color-muted)">مثال أصلي يوضح بطاقة، زر، تبويبات، نافذة حوار، وحركة تحترم إعدادات الوصولية.</p>
+  <section class="k-surface" style="padding:1.5rem;margin-top:2rem">
+    <div role="tablist" aria-label="أقسام المرجع" style="display:flex;gap:.5rem;flex-wrap:wrap">
+      <button class="k-button" role="tab" aria-selected="true" aria-controls="panel-components" id="tab-components">المكونات</button>
+      <button class="k-button" role="tab" aria-selected="false" aria-controls="panel-motion" id="tab-motion">الحركة</button>
+    </div>
+    <div id="panel-components" role="tabpanel" tabindex="0" style="padding-top:1.5rem">
+      <h2>بطاقة مكون</h2><p>ابدأ من الدلالة، ثم أضف الهوية البصرية.</p><button class="k-button" id="open-dialog">افتح النافذة</button>
+    </div>
+    <div id="panel-motion" role="tabpanel" tabindex="0" hidden style="padding-top:1.5rem"><h2>حركة آمنة</h2><p>استخدم opacity وtransform، وفّر reduced-motion، ولا تجعل الحركة شرطًا لفهم المحتوى.</p></div>
+  </section>
+  <dialog id="dialog" class="k-surface" aria-labelledby="dialog-title"><h2 id="dialog-title">تأكيد الإجراء</h2><p>هذه نافذة حوار أصلية مع إغلاق واضح وتركيز مُدار من المتصفح.</p><button class="k-button" id="close-dialog">إغلاق</button></dialog>
+</main>
+<script>
+const tabs=[...document.querySelectorAll('[role="tab"]')];
+tabs.forEach(tab=>tab.addEventListener('click',()=>{tabs.forEach(t=>{const active=t===tab;t.setAttribute('aria-selected',active);document.getElementById(t.getAttribute('aria-controls')).hidden=!active;});}));
+const dialog=document.querySelector('#dialog'); document.querySelector('#open-dialog').onclick=()=>dialog.showModal(); document.querySelector('#close-dialog').onclick=()=>dialog.close();
+</script>
+</body></html>

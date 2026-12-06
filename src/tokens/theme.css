@@ -1,0 +1,30 @@
+:root {
+  --k-color-bg: #0b1020;
+  --k-color-surface: #121a2f;
+  --k-color-surface-raised: #18233d;
+  --k-color-text: #f5f7ff;
+  --k-color-muted: #aab5cf;
+  --k-color-primary: #7c5cff;
+  --k-color-primary-strong: #a78bfa;
+  --k-color-success: #34d399;
+  --k-color-warning: #fbbf24;
+  --k-color-danger: #fb7185;
+  --k-radius-sm: 0.5rem;
+  --k-radius-md: 0.875rem;
+  --k-radius-lg: 1.25rem;
+  --k-shadow-card: 0 20px 60px rgb(0 0 0 / 0.22);
+  --k-space-1: 0.25rem;
+  --k-space-2: 0.5rem;
+  --k-space-3: 0.75rem;
+  --k-space-4: 1rem;
+  --k-space-6: 1.5rem;
+  --k-space-8: 2rem;
+  --k-duration-fast: 140ms;
+  --k-duration-normal: 240ms;
+  --k-ease-standard: cubic-bezier(.2,.8,.2,1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --k-duration-fast: 1ms; --k-duration-normal: 1ms; }
+  *, *::before, *::after { animation-duration: 1ms !important; transition-duration: 1ms !important; scroll-behavior: auto !important; }
+}
