@@ -1,0 +1,88 @@
+---
+title: MCP Server
+description: Connect the SmoothUI registry to Claude Code, Grok Build (formerly Cursor), VS Code, or Codex using the shadcn MCP server. See what is available in ChatGPT.
+---
+
+Use the [shadcn MCP server](https://ui.shadcn.com/docs/mcp) to find and install SmoothUI components without leaving your coding assistant.
+
+## Configure the registry
+
+For local clients, add SmoothUI to the `registries` object in your project's `components.json`. If the file does not exist yet, run `npx shadcn@latest init` first.
+
+```json title="components.json"
+{
+  "registries": {
+    "@smoothui": "https://smoothui.dev/r/{name}.json"
+  }
+}
+```
+
+## Connect your client
+
+<McpClientTabs>
+
+<McpClientPanel value="claude">
+
+Run this command from your project root:
+
+```bash title="Terminal"
+npx shadcn@latest mcp init --client claude
+```
+
+Restart Claude Code, approve the project server if prompted, and run `/mcp` to check its status.
+
+</McpClientPanel>
+
+<McpClientPanel value="cursor">
+
+Run this command from your project root:
+
+```bash title="Terminal"
+npx shadcn@latest mcp init --client cursor
+```
+
+Open **Customize** in the sidebar and enable the project's shadcn server.
+
+</McpClientPanel>
+
+<McpClientPanel value="vscode">
+
+Run this command from your project root:
+
+```bash title="Terminal"
+npx shadcn@latest mcp init --client vscode
+```
+
+Open `.vscode/mcp.json`, start the shadcn server, then enable its tools in GitHub Copilot Chat.
+
+</McpClientPanel>
+
+<McpClientPanel value="codex">
+
+Use the [Codex CLI](https://developers.openai.com/codex/mcp) to register the local server:
+
+```bash title="Terminal"
+codex mcp add shadcn -- npx -y shadcn@latest mcp
+```
+
+Restart Codex, then start a session from the project with `components.json`. Use `codex mcp list` to check the registration.
+
+</McpClientPanel>
+
+<McpClientPanel value="chatgpt">
+
+[ChatGPT custom MCP plugins](https://developers.openai.com/api/docs/guides/custom-mcp-server) connect to a remote server over HTTP. The shadcn server above is a local command, and SmoothUI does not host a ChatGPT MCP endpoint. The registry URL is not an MCP server URL.
+
+In ChatGPT, share the [SmoothUI documentation index](/llms.txt) or [full documentation](/llms-full.txt) as context. To install components directly into a local project, use Codex or one of the editor clients instead.
+
+</McpClientPanel>
+
+</McpClientTabs>
+
+## Try a prompt
+
+- Show me the components in the `@smoothui` registry.
+- Install `@smoothui/siri-orb` in this project.
+- Show me how to use the component you installed.
+
+For a different way to browse the catalog, see the [AI integration guide](/docs/guides/ai-integration) or [REST API](/docs/guides/api).

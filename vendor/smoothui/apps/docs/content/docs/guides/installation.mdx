@@ -1,0 +1,85 @@
+---
+title: Installation
+description: Learn how to install SmoothUI components using the SmoothUI CLI, shadcn CLI, or manual installation methods.
+---
+
+Use the SmoothUI CLI to browse and install components, or use the shadcn CLI if you already use it in your project. For a first install and render, follow [Getting Started](/docs/guides/getting-started).
+
+## Installation (SmoothUI CLI)
+
+### Add Components
+
+<PackageManagerTabs
+  pnpm="pnpm dlx smoothui-cli@latest add siri-orb"
+  npm="npx smoothui-cli@latest add siri-orb"
+  yarn="yarn dlx smoothui-cli@latest add siri-orb"
+  bun="bunx smoothui-cli@latest add siri-orb"
+/>
+
+### Add Multiple Components
+
+<PackageManagerTabs
+  pnpm="pnpm dlx smoothui-cli@latest add siri-orb rich-popover float-input"
+  npm="npx smoothui-cli@latest add siri-orb rich-popover float-input"
+  yarn="yarn dlx smoothui-cli@latest add siri-orb rich-popover float-input"
+  bun="bunx smoothui-cli@latest add siri-orb rich-popover float-input"
+/>
+
+### Interactive Mode
+
+Run `add` without arguments to browse and select multiple components.
+
+<PackageManagerTabs
+  pnpm="pnpm dlx smoothui-cli@latest add"
+  npm="npx smoothui-cli@latest add"
+  yarn="yarn dlx smoothui-cli@latest add"
+  bun="bunx smoothui-cli@latest add"
+/>
+
+### List Available Components
+
+<PackageManagerTabs
+  pnpm="pnpm dlx smoothui-cli@latest list"
+  npm="npx smoothui-cli@latest list"
+  yarn="yarn dlx smoothui-cli@latest list"
+  bun="bunx smoothui-cli@latest list"
+/>
+
+## Installation (shadcn Registry)
+
+Use the `@smoothui` namespace. SmoothUI [primitives](/docs/primitives) use Base UI by default. For Radix, set a non-`base-*` style and use the style-aware registry URL in `components.json`:
+
+```json
+{
+  "style": "radix-nova",
+  "registries": {
+    "@smoothui": "https://smoothui.dev/r/{style}/{name}.json"
+  }
+}
+```
+
+### Install Components
+
+<PackageManagerTabs
+  pnpm="pnpm dlx shadcn@latest add @smoothui/siri-orb"
+  npm="npx shadcn@latest add @smoothui/siri-orb"
+  yarn="yarn dlx shadcn@latest add @smoothui/siri-orb"
+  bun="bunx shadcn@latest add @smoothui/siri-orb"
+/>
+
+### Install Multiple Components
+
+<PackageManagerTabs
+  pnpm="pnpm dlx shadcn@latest add @smoothui/rich-popover @smoothui/float-input"
+  npm="npx shadcn@latest add @smoothui/rich-popover @smoothui/float-input"
+  yarn="yarn dlx shadcn@latest add @smoothui/rich-popover @smoothui/float-input"
+  bun="bunx shadcn@latest add @smoothui/rich-popover @smoothui/float-input"
+/>
+
+### Use Components
+
+The CLI copies source into your project. See [render Siri Orb](/docs/guides/getting-started#step-4-use-the-component) for a working import and example.
+
+## Framework setup
+
+[Next.js](/docs/guides/nextjs) · [Vite + React](/docs/guides/vite) · [Astro](/docs/guides/astro) · [Remix](/docs/guides/remix) · [TanStack Start](/docs/guides/tanstack-start)

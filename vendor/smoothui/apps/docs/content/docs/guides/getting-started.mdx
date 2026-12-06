@@ -1,0 +1,51 @@
+---
+title: Getting Started
+description: Get up and running with SmoothUI in your React project in under 5 minutes.
+---
+
+## Prerequisites
+
+Use a project with React 19, Tailwind CSS 4, and a Node.js version supported by your framework.
+
+## 1. Prepare your project [#step-1-set-up-a-nextjs-project]
+
+Starting from scratch? Follow the [Next.js setup guide](/docs/guides/nextjs) to create a project first. Already using another framework? See the [framework guides](/docs/guides/installation#framework-setup).
+
+<span id="step-2-initialize-shadcnui" />
+
+If your project doesn't have a `components.json` yet, initialize shadcn:
+
+```bash
+npx shadcn@latest init
+```
+
+## 2. Install Siri Orb [#step-3-install-your-first-component]
+
+<span id="option-a-smoothui-cli-recommended" />
+
+```bash
+npx smoothui-cli@latest add siri-orb
+```
+
+<span id="option-b-shadcn-registry" />
+
+Prefer shadcn CLI, pnpm, Yarn, or Bun? See [Installation](/docs/guides/installation) for the commands.
+
+## 3. Render it [#step-4-use-the-component]
+
+```tsx title="app/page.tsx"
+import SiriOrb from "@/components/smoothui/siri-orb";
+
+export default function Page() {
+  return <SiriOrb size="160px" />;
+}
+```
+
+Start your dev server and open the page. You should see the animated orb.
+
+<span id="step-5-explore-more-components" />
+<span id="popular-components-to-try" />
+<span id="how-it-works" />
+<span id="next-steps" />
+
+The CLI copies component source into your project so you can edit it directly. Pick your next component from the [catalog](/docs/components), try a [theme](/docs/guides/themes), or browse the [documentation overview](/docs).

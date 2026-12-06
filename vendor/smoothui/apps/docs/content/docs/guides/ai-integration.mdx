@@ -1,0 +1,38 @@
+---
+title: AI Integration
+description: SmoothUI is built for AI-assisted development. Discover components via MCP, REST API, and machine-readable catalogs.
+---
+
+## Quick Start
+
+| If you want to… | Use |
+| --- | --- |
+| Find and install components from Claude Code, Grok Build, VS Code, or Codex | [MCP Server](/docs/guides/mcp) |
+| Search components or fetch source from a script or tool | [REST API](/docs/guides/api) |
+| Give a model context about the library | [Machine-readable catalog](#machine-readable-catalog) |
+
+## For AI Agents
+
+### MCP Server (Recommended)
+
+Use the shadcn MCP server to browse the SmoothUI registry from your editor. The [MCP guide](/docs/guides/mcp) has setup instructions and example prompts for each supported client.
+
+### REST API
+
+Use the [API reference](/docs/guides/api) to search for a component and fetch its props and source as JSON. No authentication is required.
+
+### Machine-Readable Catalog
+
+- [`/llms.txt`](/llms.txt) — start here for the library overview.
+- [`/llms-full.txt`](/llms-full.txt) — full catalog with usage details.
+- [`/llms-components.json`](/llms-components.json) — structured component metadata.
+
+## Agent Workflow
+
+1. **Find** a component through MCP or the API.
+2. **Inspect** its props and usage before choosing it.
+3. **Install** it with the command in its metadata, then adapt it to the project.
+
+<span id="learn-more" />
+
+For install commands and package manager options, see [Installation](/docs/guides/installation).
