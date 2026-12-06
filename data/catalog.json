@@ -1,0 +1,14 @@
+{
+  "name": "kayan-web-uiux",
+  "policy": "curated-dependencies-with-original-examples",
+  "categories": [
+    {"id":"components","title":"Web UI components","packages":["@mui/material","@chakra-ui/react","@radix-ui/react-dialog","@headlessui/react","lit","shadcn/ui"]},
+    {"id":"icons","title":"Icons","packages":["lucide-react","@heroicons/react","@tabler/icons-react","@phosphor-icons/react","material-symbols","iconoir-react"]},
+    {"id":"motion","title":"Motion and interaction","packages":["motion","animejs","lottie-web","@react-spring/web","@formkit/auto-animate","lenis"]},
+    {"id":"css","title":"CSS and design","packages":["tailwindcss","daisyui","stylelint"]},
+    {"id":"charts","title":"Data visualization","packages":["echarts","chart.js","d3","plotly.js-dist-min","vega-lite","recharts","@nivo/core"]},
+    {"id":"accessibility","title":"Accessibility and forms","packages":["react-aria-components","@radix-ui/react-dialog","@headlessui/react","react-hook-form"]},
+    {"id":"media","title":"SVG, 3D and media","packages":["@phosphor-icons/core","ionicons","three","@react-three/fiber","sharp"]},
+    {"id":"tooling","title":"Tooling and testing","packages":["vite","vitest","@playwright/test","storybook","@testing-library/react"]}
+  ]
+}
