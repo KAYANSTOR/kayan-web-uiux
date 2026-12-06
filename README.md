@@ -12,7 +12,7 @@ npm run dev
 npm run check:licenses
 ```
 
-افتح `examples/vanilla/index.html` مباشرة أو شغّل خادمًا محليًا:
+افتح `examples/vanilla/index.html` أو `examples/vanilla/inspiration-library.html` مباشرة أو شغّل خادمًا محليًا:
 
 ```bash
 npx serve .
@@ -28,6 +28,8 @@ npx serve .
 - `src/tokens/`: ألوان ومسافات وأنصاف أقطار وظلال وحركة.
 - `src/components/`: مكونات مرجعية مستقلة عن مكتبة واحدة.
 - `licenses/`: سياسة التراخيص وسجل الاعتماديات.
+- `docs/source-audits/`: تحليل المصادر الخمسة المطلوبة وحدود إعادة الاستخدام.
+- `docs/patterns/`: أنماط Kayan الأصلية المستخلصة من الأفكار العامة.
 
 ## فلسفة الاستخدام
 

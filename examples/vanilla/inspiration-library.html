@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kayan Inspiration Library</title><link rel="stylesheet" href="../../src/styles/base.css"><style>
+  main{max-width:1100px;margin:auto;padding:3rem 1rem}.toolbar{display:flex;gap:.75rem;flex-wrap:wrap;margin:2rem 0}.toolbar input,.toolbar button{border:1px solid rgb(255 255 255/.16);border-radius:var(--k-radius-md);padding:.7rem 1rem;background:var(--k-color-surface);color:inherit}.toolbar button[aria-pressed=true]{background:var(--k-color-primary);border-color:transparent}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem}.card{padding:1rem;min-height:180px;transition:transform var(--k-duration-normal) var(--k-ease-standard),border-color var(--k-duration-normal) var(--k-ease-standard)}.card:hover{transform:translateY(-5px);border-color:var(--k-color-primary-strong)}.tag{display:inline-block;color:var(--k-color-primary-strong);font-size:.85rem}.empty{padding:2rem;text-align:center;color:var(--k-color-muted)}
+</style></head>
+<body><main><p style="color:var(--k-color-primary-strong)">KAYAN / ORIGINAL PATTERN</p><h1>مكتبة إلهام قابلة للبحث</h1><p style="color:var(--k-color-muted)">نمط أصلي يجمع التصفح والتصفية وبيانات الترخيص دون نسخ أصول خارجية.</p><div class="toolbar"><label>ابحث <input id="search" type="search" placeholder="مثال: motion" aria-controls="cards"></label><button class="filter" aria-pressed="true" data-filter="all">الكل</button><button class="filter" aria-pressed="false" data-filter="motion">الحركة</button><button class="filter" aria-pressed="false" data-filter="accessibility">الوصولية</button><button class="filter" aria-pressed="false" data-filter="3d">3D</button></div><section id="cards" class="grid" aria-live="polite"></section><p id="empty" class="empty" hidden>لا توجد نتائج. جرّب كلمة أو فئة أخرى.</p></main><script>
+const items=[
+ {title:'Motion contract',category:'motion',description:'حركة قصيرة مع reduced-motion وحالة إيقاف واضحة.',license:'MIT / original'},
+ {title:'Accessible project overlay',category:'accessibility',description:'تفاصيل مشروع مع Escape واستعادة التركيز وزر إغلاق.',license:'MIT / original'},
+ {title:'3D budget card',category:'3d',description:'مشهد اختياري مع poster ثابت وlazy loading وfallback.',license:'MIT / original'},
+ {title:'Token-first dashboard',category:'accessibility',description:'بطاقة بيانات تعتمد tokens وتباينًا واضحًا وحالة empty.',license:'MIT / original'}
+];
+const cards=document.querySelector('#cards'),empty=document.querySelector('#empty'),search=document.querySelector('#search');let filter='all';
+function render(){const q=search.value.trim().toLowerCase();const result=items.filter(x=>(filter==='all'||x.category===filter)&&(!q||Object.values(x).some(v=>v.toLowerCase().includes(q))));cards.innerHTML=result.map(x=>`<article class="card k-surface"><span class="tag">${x.category}</span><h2>${x.title}</h2><p>${x.description}</p><small>${x.license}</small></article>`).join('');empty.hidden=result.length>0}
+document.querySelectorAll('.filter').forEach(b=>b.onclick=()=>{filter=b.dataset.filter;document.querySelectorAll('.filter').forEach(x=>x.setAttribute('aria-pressed',x===b));render()});search.oninput=render;render();
+</script></body></html>
